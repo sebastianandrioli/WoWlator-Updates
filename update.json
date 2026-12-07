@@ -1,6 +1,7 @@
-3{
-  "versionCode": 33,
-  "versionName": "11.2",
-  "changelog": "• Cámara táctil blindada en saltos y portales\n• Nuevos modos: SMAA, Modo Cine y Relieve/Sombras\n• Control térmico automático\n• Optimización de renderizado OpenGL",
+{
+  "versionCode": 34,
+  "versionName": "11.2 (r2)",
+  "changelog": "• Box64 DynaCache activado (+FPS y menos tirones al cargar zonas y hechizos)\n• Aceleración Turnip/Adreno UBWC y caché de shaders activa por defecto\n• Optimización de texturas OpenGL y filtrado de cursor para máxima fluidez",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
+
