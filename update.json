@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "11.2 (r2)",
-  "changelog": "• Box64 DynaCache activado (+FPS y menos tirones al cargar zonas y hechizos)\n• Aceleración Turnip/Adreno UBWC y caché de shaders activa por defecto\n• Optimización de texturas OpenGL y filtrado de cursor para máxima fluidez",
+  "versionCode": 35,
+  "versionName": "11.2 (r3)",
+  "changelog": "• Joystick blindado con re-enganche automático ante caídas de FPS y multitouch\n• Nuevo Modo Edición activable desde el menú de WinlatorHUD (LK, Cata, MoP y Legion)\n• Minimapa nativo restaurado y etiqueta 'Ocultar caminar' corregida\n• Cartel de actualización adaptado a tema oscuro y claro",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
 
