@@ -1,5 +1,5 @@
 {
-  "versionCode": 36,
+  "versionCode": 37,
   "versionName": "11.2 (r4)",
   "changelog": "• Nuevo DXVK 3.2.1-gplasync integrado y perfil Box64 Extreme para más FPS\n• Efectos visuales (HDR+, Super Resolución, FXAA, SMAA) optimizados para consumir menos GPU\n• Nueva opción 'Ocultar cursor' en accesos directos e inyección automática de cámara en Config.wtf\n• Cámara táctil de WoW pulida y botón Bajar Volumen como Clic Derecho / Arrastrar hechizos",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
