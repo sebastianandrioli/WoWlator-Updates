@@ -1,7 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "11.2 (r3)",
-  "changelog": "• Joystick blindado con re-enganche automático ante caídas de FPS y multitouch\n• Nuevo Modo Edición activable desde el menú de WinlatorHUD (LK, Cata, MoP y Legion)\n• Minimapa nativo restaurado y etiqueta 'Ocultar caminar' corregida\n• Cartel de actualización adaptado a tema oscuro y claro",
+  "versionCode": 36,
+  "versionName": "11.2 (r4)",
+  "changelog": "• Nuevo DXVK 3.2.1-gplasync integrado y perfil Box64 Extreme para más FPS\n• Efectos visuales (HDR+, Super Resolución, FXAA, SMAA) optimizados para consumir menos GPU\n• Nueva opción 'Ocultar cursor' en accesos directos e inyección automática de cámara en Config.wtf\n• Cámara táctil de WoW pulida y botón Bajar Volumen como Clic Derecho / Arrastrar hechizos",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
-
