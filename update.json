@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "11.2 (r4)",
-  "changelog": "• Nuevo diseño con carátulas verticales integradas para todas las expansiones de WoW (LK, Cata, MoP, Legion y Dragonflight)\n• Opciones 'Cambiar carátula' y 'Cambiar ícono' desde galería en cada acceso directo (mantener presionado para restaurar)\n• Corrección del aviso de interfaz bloqueada al tocar NPCs en WoW 3.3.5a (Warmane)",
+  "versionCode": 39,
+  "versionName": "11.2 (r5)",
+  "changelog": "• varios fix en camara de interfaz",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
