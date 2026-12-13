@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
+  "versionCode": 38,
   "versionName": "11.2 (r4)",
-  "changelog": "• Nuevo DXVK 3.2.1-gplasync integrado y perfil Box64 Extreme para más FPS\n• Efectos visuales (HDR+, Super Resolución, FXAA, SMAA) optimizados para consumir menos GPU\n• Nueva opción 'Ocultar cursor' en accesos directos e inyección automática de cámara en Config.wtf\n• Cámara táctil de WoW pulida y botón Bajar Volumen como Clic Derecho / Arrastrar hechizos",
+  "changelog": "• Nuevo diseño con carátulas verticales integradas para todas las expansiones de WoW (LK, Cata, MoP, Legion y Dragonflight)\n• Opciones 'Cambiar carátula' y 'Cambiar ícono' desde galería en cada acceso directo (mantener presionado para restaurar)\n• Corrección del aviso de interfaz bloqueada al tocar NPCs en WoW 3.3.5a (Warmane)",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
