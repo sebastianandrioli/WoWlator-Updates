@@ -1,6 +1,6 @@
 {
-  "versionCode": 40,
-  "versionName": "11.2 (r5)",
-  "changelog": "• fix alejar y acercar la camara , fix interacciones en wow lk , nuevo arrastrar skill desde el libro de hechizos",
+  "versionCode": 41,
+  "versionName": "11.2 (r6)",
+  "changelog": "•ADPF Dinámico Inteligente, Afinidad de Núcleos Rápidos + Prioridad Máxima,Modo Turbo con Shizuku (Sin Root), Caché Persistente de Shaders + Optimizaciones de GPU/XServer",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
