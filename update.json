@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "11.2 (r6)",
-  "changelog": "•ADPF Dinámico Inteligente, Afinidad de Núcleos Rápidos + Prioridad Máxima,Modo Turbo con Shizuku (Sin Root), Caché Persistente de Shaders + Optimizaciones de GPU/XServer",
+  "versionCode": 42,
+  "versionName": "11.2 (r7)",
+  "changelog": "• Resoluciones automáticas (100% a 35%): Adaptadas a la relación de aspecto de tu pantalla .\n• Box64 y Turnip custom: Instalá tus propios archivos .tzst y .wcp desde Ajustes -> Abrir archivo.\n• Mejoras de estabilidad: Carga más limpia de drivers y componentes.",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
