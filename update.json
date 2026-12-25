@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "11.2 (r7)",
-  "changelog": "• Resoluciones automáticas (100% a 35%): Adaptadas a la relación de aspecto de tu pantalla .\n• Box64 y Turnip custom: Instalá tus propios archivos .tzst y .wcp desde Ajustes -> Abrir archivo.\n• Mejoras de estabilidad: Carga más limpia de drivers y componentes.",
+  "versionCode": 43,
+  "versionName": "11.3 (r1)",
+  "changelog": "• Configuración automática al iniciar: Detecta tu procesador y GPU (Snapdragon, Exynos o MediaTek) y crea el contenedor optimizado en un toque.\n• Escáner automático de juegos: Busca tus juegos en la carpeta Download y crea sus accesos directos listos para jugar.\n• Diagnóstico inteligente: Detecta errores de Box64, GPU o falta de RAM y ofrece repararlos automáticamente.\n• Asistente de voz A.L.F.R.E.D.: Nuevo HUD interactivo en el menú lateral para aplicar variables de entorno, cambiar drivers y optimizar FPS por voz.",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
