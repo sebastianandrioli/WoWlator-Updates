@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "11.3 (r2)",
-  "changelog": "• nueva sección de descarga de clientes de WoW • optimizacion de codigo ",
+  "versionCode": 45,
+  "versionName": "11.3 (r3)",
+  "changelog": "• optimizacion en codigo • mejoras en el área de descarga de clientes en segundo plano",
   "apkUrl": "https://github.com/sebastianandrioli/WoWlator-Updates/releases/download/v11.2/Wowlator.apk"
 }
